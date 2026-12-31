@@ -1,14 +1,10 @@
 [
   {
     "listing": "/blog.html",
-    "items": [
-      "/blog/tiny_GPT/index.html"
-    ]
+    "items": []
   },
   {
     "listing": "/index.html",
-    "items": [
-      "/blog/tiny_GPT/index.html"
-    ]
+    "items": []
   }
 ]

@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://nuhaadhmahid.com/research.html</loc>
-    <lastmod>2025-12-25T18:04:32.530Z</lastmod>
-  </url>
-  <url>
     <loc>https://nuhaadhmahid.com/blog.html</loc>
-    <lastmod>2025-12-28T15:07:24.425Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nuhaadhmahid.com/blog/tiny_GPT/index.html</loc>
-    <lastmod>2025-12-30T10:14:37.297Z</lastmod>
+    <lastmod>2026-12-31T15:24:11.673Z</lastmod>
   </url>
   <url>
     <loc>https://nuhaadhmahid.com/index.html</loc>
-    <lastmod>2025-12-28T15:06:55.194Z</lastmod>
+    <lastmod>2026-12-31T15:26:56.923Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nuhaadhmahid.com/research.html</loc>
+    <lastmod>2026-12-31T15:24:11.673Z</lastmod>
   </url>
 </urlset>
