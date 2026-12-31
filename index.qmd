@@ -26,7 +26,7 @@ listing:
 ---
 
 ::: {#about-section}
-I am a software developer building engineering simulation tools. My interest are in computational mechanics and machine learning. I will be writing about my hobby projects in this blog.
+I am a software developer building engineering simulation tools. My interests are in computational mechanics and machine learning. I will be writing about my hobby projects in this blog.
 :::
 
 <div style="height: 2cm;"></div>
